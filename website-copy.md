@@ -87,7 +87,7 @@ I offer a range of photography services across the Greater Los Angeles and Long 
 Up to 8 hours of coverage · Two locations · Online gallery with all edited images · Print release included · Drone add-on available
 
 *Half Day Wedding Coverage*
-Starting at $1,400 · Up to 4 hours
+*Starting at $1,400* · Up to 4 hours
 
 ---
 
